@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="ur-Latn" data-theme="super-premium" data-appearance="system">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mobile Tech Academy — GSM Software Repair Academy</title>
+<meta name="description" content="Mobile Tech Academy: functional GSM software repair academy in Roman Urdu, English and Urdu. Dashboard, courses with lessons, brand guides, glossary, error codes and settings.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" id="themeColor" content="#06110e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2310b981'/%3E%3Cstop offset='.55' stop-color='%2322d3ee'/%3E%3Cstop offset='1' stop-color='%238b5cf6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='15' fill='url(%23g)'/%3E%3Ctext x='32' y='44' font-family='Arial' font-size='34' font-weight='900' text-anchor='middle' fill='%2304110d'%3EM%3C/text%3E%3C/svg%3E">
+<style>
+:root{--bg:#06110e;--bg2:#0a1d17;--card:#0d241c;--card2:#102e24;--line:rgba(52,211,153,.18);--text:#ecfdf5;--muted:#a7c4b8;--emerald:#10b981;--cyan:#22d3ee;--violet:#8b5cf6;--header:rgba(6,17,14,.86);--accent:#6ee7b7;--shadow:0 18px 50px rgba(0,0,0,.35);--radius:18px}
+html[data-appearance="light"]{--bg:#eef7f2;--bg2:#e2f2ea;--card:#fff;--card2:#f4fbf7;--line:rgba(5,120,85,.2);--text:#0a2118;--muted:#47665a;--header:rgba(238,247,242,.9);--accent:#047857;--shadow:0 18px 45px rgba(6,60,40,.13)}
+@media(prefers-color-scheme:light){html[data-appearance="system"]{--bg:#eef7f2;--bg2:#e2f2ea;--card:#fff;--card2:#f4fbf7;--line:rgba(5,120,85,.2);--text:#0a2118;--muted:#47665a;--header:rgba(238,247,242,.9);--accent:#047857;--shadow:0 18px 45px rgba(6,60,40,.13)}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:radial-gradient(900px 500px at 85% -5%,rgba(34,211,238,.15),transparent 60%),radial-gradient(800px 500px at -10% 10%,rgba(16,185,129,.17),transparent 60%),linear-gradient(180deg,var(--bg),var(--bg2));color:var(--text);line-height:1.6;min-height:100vh}
+button{font:inherit;cursor:pointer}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px 96px}
+header{position:sticky;top:0;z-index:30;backdrop-filter:blur(14px);background:var(--header);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:12px;padding:12px 0}
+.logo{width:44px;height:44px;border-radius:13px;background:linear-gradient(135deg,var(--emerald),var(--cyan) 55%,var(--violet));display:grid;place-items:center;font-weight:900;font-size:22px;color:#04120d;flex:none}
+.brand b{display:block;font-size:16.5px;line-height:1.15}.brand span{font-size:12px;color:var(--muted)}
+.search{margin-left:auto;flex:0 1 320px;padding:11px 15px;border-radius:13px;border:1px solid var(--line);background:var(--card);color:var(--text);outline:none;font-size:14px}
+.search:focus{border-color:var(--emerald)}
+@media(max-width:640px){.brand span{display:none}.search{flex:1}}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:16px 0 4px;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:none;border:1px solid var(--line);background:var(--card);color:var(--muted);border-radius:999px;padding:9px 17px;font-weight:800;font-size:14px}
+.tab.on{background:linear-gradient(135deg,var(--emerald),var(--cyan));color:#04120d;border-color:transparent}
+.view{display:none;padding-top:22px}.view.on{display:block}
+.hero{border:1px solid var(--line);border-radius:26px;padding:34px 26px;background:linear-gradient(135deg,rgba(16,185,129,.16),rgba(34,211,238,.09),rgba(139,92,246,.13));box-shadow:var(--shadow)}
+.badge{display:inline-block;border:1px solid var(--line);background:rgba(16,185,129,.1);color:var(--accent);border-radius:999px;padding:5px 13px;font-size:12.5px;font-weight:800}
+h1{font-size:clamp(29px,5.4vw,46px);line-height:1.14;margin:16px 0 10px;letter-spacing:-.5px}
+h1 .grad{background:linear-gradient(90deg,var(--emerald),var(--cyan),var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--muted);max-width:700px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:11px;margin-top:24px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px 10px;text-align:center}
+.stat b{font-size:24px;display:block}.stat span{font-size:12px;color:var(--muted)}
+@media(max-width:640px){.stats{grid-template-columns:repeat(2,1fr)}}
+h2{font-size:clamp(23px,4vw,31px);letter-spacing:-.4px;margin:8px 0 6px}
+.sub{color:var(--muted);margin-bottom:20px;max-width:720px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.grid{grid-template-columns:1fr}}
+.card{text-align:left;width:100%;background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:var(--radius);padding:20px;color:var(--text);box-shadow:var(--shadow);transition:transform .16s,border-color .16s}
+.card:hover{transform:translateY(-3px);border-color:rgba(52,211,153,.5)}
+.card h3{font-size:16.5px;margin-bottom:6px}.card p{color:var(--muted);font-size:13.5px}
+.tag{display:inline-block;margin-top:12px;font-size:11px;font-weight:800;letter-spacing:.4px;color:var(--accent);background:rgba(16,185,129,.12);border-radius:999px;padding:4px 10px}
+.bar{height:8px;border-radius:99px;background:rgba(127,127,127,.22);overflow:hidden;margin-top:13px}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--emerald),var(--cyan));border-radius:99px;transition:width .3s}
+.panel{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:22px;padding:24px;box-shadow:var(--shadow)}
+.back{border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:11px;padding:8px 15px;font-weight:800;margin-bottom:16px}
+.lesson{border:1px solid var(--line);border-radius:15px;margin-top:11px;overflow:hidden;background:var(--card)}
+.lesson>button{width:100%;display:flex;gap:11px;align-items:center;text-align:left;background:none;border:0;color:var(--text);padding:15px 17px;font-weight:800;font-size:15px}
+.lesson .num{flex:none;width:30px;height:30px;border-radius:9px;display:grid;place-items:center;background:rgba(16,185,129,.14);color:var(--accent);font-size:13px}
+.lesson .done{margin-left:auto;color:var(--accent);font-size:13px;flex:none}
+.lesson .body{display:none;padding:0 17px 17px 58px;color:var(--muted);font-size:14.5px}
+.lesson.open .body{display:block}
+@media(max-width:560px){.lesson .body{padding-left:17px}}
+.btn{display:inline-block;border:0;padding:11px 20px;border-radius:13px;font-weight:800;font-size:14px;background:linear-gradient(135deg,var(--emerald),var(--cyan));color:#04120d;margin-top:14px}
+.btn.ghost{background:var(--card);color:var(--text);border:1px solid var(--line)}
+.chips{display:flex;flex-wrap:wrap;gap:9px}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:999px;padding:9px 16px;font-size:13.5px;font-weight:700}
+.chip:hover{border-color:rgba(52,211,153,.55)}
+.row{display:flex;gap:12px;justify-content:space-between;padding:13px 2px;border-bottom:1px solid var(--line);font-size:14.5px}
+.row:last-child{border-bottom:0}.row b{flex:none}.row span{color:var(--muted);text-align:right}
+code{background:rgba(16,185,129,.13);color:var(--accent);border-radius:7px;padding:2px 8px;font-size:13px}
+.check{display:flex;gap:11px;align-items:flex-start;padding:11px 2px;border-bottom:1px solid var(--line);font-size:14.5px;cursor:pointer}
+.check:last-child{border-bottom:0}.check input{width:19px;height:19px;accent-color:var(--emerald);flex:none;margin-top:2px}
+.seg{display:flex;gap:5px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px;width:fit-content;flex-wrap:wrap}
+.seg button{border:0;background:transparent;color:var(--muted);border-radius:999px;padding:8px 16px;font-size:13.5px;font-weight:800}
+.seg button.on{background:linear-gradient(135deg,var(--emerald),var(--cyan));color:#04120d}
+.setrow{display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:16px 0;border-bottom:1px solid var(--line)}
+.setrow:last-child{border-bottom:0}.setrow p{color:var(--muted);font-size:13.5px}
+.empty{display:none;color:var(--muted);text-align:center;padding:28px}
+footer{color:var(--muted);font-size:13px;text-align:center;padding:34px 16px 10px}
+.bottomnav{position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--header);backdrop-filter:blur(14px);border-top:1px solid var(--line);display:none}
+.bottomnav div{max-width:760px;margin:0 auto;display:grid;grid-template-columns:repeat(7,1fr)}
+.bottomnav button{background:none;border:0;color:var(--muted);padding:11px 1px 13px;font-size:10.5px;font-weight:800;white-space:nowrap;overflow:hidden}
+.bottomnav button.on{color:var(--accent)}
+@media(max-width:760px){.bottomnav{display:block}.tabs{display:none}}
+[dir="rtl"] .lesson .done{margin-left:0;margin-right:auto}
+[dir="rtl"] .row span{text-align:left}
+</style>
+</head>
+<body>
+<header><div class="wrap" style="padding-bottom:0"><div class="nav">
+  <div class="logo">M</div>
+  <div class="brand"><b>Mobile Tech Academy</b><span data-i="tagline">GSM Software Repair Academy</span></div>
+  <input class="search" id="globalSearch" type="search" placeholder="Search course, brand, term...">
+</div>
+<div class="tabs" id="tabs"></div>
+</div></header>
+
+<main class="wrap">
+  <section class="view on" id="view-dashboard">
+    <div class="hero">
+      <span class="badge" data-i="badge">Super Premium Theme · System Appearance · 3 Languages</span>
+      <h1><span data-i="h1a">Mobile software repair</span> <span class="grad" data-i="h1b">academy</span></h1>
+      <p data-i="heroP">Dashboard se course kholo, lesson parho, complete mark karo aur apni progress dekho. Brands, glossary, error codes aur settings — sab isi ek academy mein kaam karta hai.</p>
+      <div class="stats">
+        <div class="stat"><b id="statCourses">8</b><span data-i="sCourses">Courses</span></div>
+        <div class="stat"><b id="statLessons">0</b><span data-i="sLessons">Lessons</span></div>
+        <div class="stat"><b>20</b><span data-i="sBrands">Brand guides</span></div>
+        <div class="stat"><b id="statProgress">0%</b><span data-i="sProgress">Tumhari progress</span></div>
+      </div>
+    </div>
+    <h2 style="margin-top:34px" data-i="dashCourses">Courses</h2>
+    <p class="sub" data-i="dashCoursesP">Kisi bhi course par tap karo, us ke lessons khul jayenge.</p>
+    <div class="grid" id="dashGrid"></div>
+  </section>
+
+  <section class="view" id="view-courses">
+    <h2 data-i="coursesH">Tamam Courses</h2>
+    <p class="sub" data-i="coursesP">Har course mein step-by-step lessons hain. Lesson parho, phir complete mark karo.</p>
+    <div class="grid" id="courseGrid"></div>
+    <p class="empty" id="courseEmpty" data-i="empty">Is search par kuch nahi mila.</p>
+  </section>
+
+  <section class="view" id="view-course">
+    <button class="back" id="courseBack">← <span data-i="back">Wapas</span></button>
+    <div class="panel">
+      <span class="tag" id="courseTag"></span>
+      <h2 id="courseTitle" style="margin-top:10px"></h2>
+      <p class="sub" id="courseDesc" style="margin-bottom:6px"></p>
+      <div class="bar"><i id="courseBar" style="width:0%"></i></div>
+      <p style="color:var(--muted);font-size:13px;margin-top:8px" id="courseProgressText"></p>
+      <div id="lessonList"></div>
+    </div>
+  </section>
+
+  <section class="view" id="view-brands">
+    <h2 data-i="brandsH">Brand Guides</h2>
+    <p class="sub" data-i="brandsP">Brand chuno — us ke modes, drivers, firmware aur common problems ki guide khulegi.</p>
+    <div class="chips" id="brandChips"></div>
+    <div class="panel" id="brandPanel" style="margin-top:20px;display:none"></div>
+  </section>
+
+  <section class="view" id="view-glossary">
+    <h2 data-i="glossaryH">Glossary — Technical Terms</h2>
+    <p class="sub" data-i="glossaryP">Har technical lafz asan Roman Urdu mein. Upar search se lafz dhoondo.</p>
+    <div class="panel" id="glossaryList"></div>
+    <p class="empty" id="glossaryEmpty" data-i="empty2">Is search par kuch nahi mila.</p>
+  </section>
+
+  <section class="view" id="view-reference">
+    <h2 data-i="refH">Reference</h2>
+    <p class="sub" data-i="refP">Error codes, safe ADB commands aur phone kharidne ki checklist.</p>
+    <div class="panel" style="margin-bottom:16px"><h3 data-i="errH">Common Problems aur Pehla Check</h3><div id="errorList" style="margin-top:8px"></div></div>
+    <div class="panel" style="margin-bottom:16px"><h3 data-i="adbH">Safe ADB / Fastboot Commands</h3><div id="adbList" style="margin-top:8px"></div></div>
+    <div class="panel"><h3 data-i="buyH">Phone Buy Checklist</h3><p style="color:var(--muted);font-size:13.5px;margin:6px 0 8px" data-i="buyP">Phone lete waqt ek ek karke tick karo.</p><div id="buyList"></div><p id="buyScore" style="margin-top:14px;font-weight:800;color:var(--accent)"></p></div>
+  </section>
+
+  <section class="view" id="view-services">
+    <h2 data-i="servicesH">Professional Services</h2>
+    <p class="sub" data-i="servicesP">Apne phone ka software masla hai ya dukaan ke liye reliable software partner chahiye?</p>
+    <div class="grid">
+      <div class="card"><h3 data-i="sv1h">Software Repair</h3><p data-i="sv1p">Hang logo, bootloop, update fail aur software errors ki professional diagnosis aur repair.</p><span class="tag">Service</span></div>
+      <div class="card"><h3 data-i="sv2h">Firmware aur Update</h3><p data-i="sv2p">Sahi model ke liye official firmware, safe flashing process aur update guidance.</p><span class="tag">Service</span></div>
+      <div class="card"><h3 data-i="sv3h">Training aur Guidance</h3><p data-i="sv3p">Beginners ke liye GSM software ki bunyad, PC setup, drivers aur tools ki samajh.</p><span class="tag">Training</span></div>
+    </div>
+    <div class="panel" style="margin-top:18px;text-align:center">
+      <h3 data-i="contactH">Kaam shuru karte hain</h3>
+      <p style="color:var(--muted);margin:8px auto 4px;max-width:520px" data-i="contactP">Apna phone model aur masla batao, main guide kar dunga ke kya solution hai aur kitna time lagega.</p>
+      <a class="btn" id="waBtn" href="https://github.com/ZyroPrimeTools" target="_blank" rel="noopener" data-i="contactBtn">GitHub par rabta karo</a>
+    </div>
+  </section>
+
+  <section class="view" id="view-settings">
+    <h2 data-i="settingsH">Settings</h2>
+    <p class="sub" data-i="settingsP">Theme, appearance aur language yahan se badlo.</p>
+    <div class="panel">
+      <div class="setrow"><div><b>Theme</b><p data-i="themeP">Default theme hamesha Super Premium hai.</p></div><span class="tag" style="margin:0">Super Premium</span></div>
+      <div class="setrow"><div><b>Appearance</b><p data-i="appearanceP">System default hai — device ke dark/light mode ke hisaab se automatic.</p></div>
+        <div class="seg" id="appearanceSeg">
+          <button data-appearance-btn="system" class="on">System</button>
+          <button data-appearance-btn="dark">Dark</button>
+          <button data-appearance-btn="light">Light</button>
+        </div></div>
+      <div class="setrow"><div><b>Language</b><p data-i="langP">Interface ki language chuno. Lessons Roman Urdu mein hain.</p></div>
+        <div class="seg" id="langSeg">
+          <button data-lang-btn="roman" class="on">Roman</button>
+          <button data-lang-btn="en">English</button>
+          <button data-lang-btn="ur">اردو</button>
+        </div></div>
+      <div class="setrow"><div><b data-i="progressH">Progress</b><p id="settingsProgress"></p></div>
+        <button class="btn ghost" id="resetProgress" style="margin:0" data-i="resetBtn">Progress reset karo</button></div>
+    </div>
+  </section>
+
+  <footer>© <span id="year"></span> Mobile Tech Academy · ZyroPrimeTools<br><span data-i="foot">Seekho, practice karo, aur apni skill se kamao.</span></footer>
+</main>
+
+<nav class="bottomnav"><div id="bottomNav"></div></nav>
+
+<script>
+const COURSES=[
+{id:"basics",title:"Software Repair Basics",desc:"Mobile software ki bunyad — phone on kaise hota hai, masla software hai ya hardware, pehla check kya ho.",tag:"Core Course",lessons:[
+["Phone software kaam kaise karta hai","Har phone mein bootloader sab se pehle chalta hai, phir kernel, phir Android/iOS system. Agar phone logo par ruk jaye to aksar masla system partition ya update ke darmiyan rukne se hota hai. Pehle hamesha ye note karo: phone kis stage tak jata hai — bilkul dead, logo tak, ya home screen tak. Ye ek note aadhi diagnosis hai."],
+["Software ya hardware — pehchan","Software masla: hang logo, bootloop, apps crash, update fail, settings kharab. Hardware masla: charging nahi, display lines, garam hona, girne ke baad dead. Agar phone recovery/download mode mein jata hai to board zinda hai aur software ka chance zyada hai. Pehle ye farq saaf karo, warna waqt zaya hota hai."],
+["Diagnosis ka sahi tareeqa","Customer se teen sawal: masla kab shuru hua, us se pehle kya hua (update, girna, paani), aur data zaroori hai ya nahi. Phir battery, cable aur port check karo. Phir model aur build number note karo. Bina diagnosis ke seedha flash karna sab se bari ghalti hai."],
+["Data safety pehle","Koi bhi kaam shuru karne se pehle customer ko saaf batao ke data ja sakta hai ya nahi. Agar phone on hota hai to backup ki koshish pehle karo. Data ki zimmedari pehle din se saaf rakho, baad ki ladai khatam ho jati hai."]]},
+{id:"firmware",title:"Official Firmware & Flash Safety",desc:"Sahi firmware chunna, official source, aur safe flashing ke usool.",tag:"Safety First",lessons:[
+["Sahi firmware kaise pehchanein","Sirf model name kaafi nahi — exact model code, region aur build number match karo. Ghalat region ya purana build flash karne se phone band bhi ho sakta hai. Settings > About mein build number hamesha note karo, aur naya firmware us se purana na ho."],
+["Official source kyun zaroori hai","Firmware hamesha brand ki official jagah ya bharosay walay source se lo. Random site ki file mein kharab ya modified system ho sakta hai. File ka size aur naam download ke baad dobara check karo."],
+["Flash se pehle checklist","Battery kam se kam 50%, achi quality ki cable, PC ka peeche wala USB port, drivers pehle se install, aur customer ko data ka bata diya ho. Flash ke darmiyan cable hilna sab se khatarnak hai — phone aur PC dono ko sakoon se rakho."],
+["Flash ke baad ke checks","Pehla boot waqt leta hai, ghabrana nahi. Phir touch, display, camera, speaker, charging, SIM signal aur Wi-Fi ek ek karke test karo. Customer ko dene se pehle ye test lazmi hai."]]},
+{id:"drivers",title:"Drivers & PC Setup",desc:"Har chipset ke drivers, ports aur PC ki sahi setting.",tag:"PC Setup",lessons:[
+["Driver hota kya hai","Driver PC ko batata hai ke phone se kis language mein baat karni hai. Driver ghalat ya missing ho to tool phone ko dekhega hi nahi. Har brand aur chipset ka driver alag hota hai — MediaTek, Qualcomm, Spreadtrum/Unisoc, Samsung, Apple sab ke apne."],
+["Port pehchanna","Phone lagane par Device Manager mein naya port aata hai. Port ka naam batata hai phone kis mode mein hai. Agar port aa kar gayab ho raha hai to cable, port ya driver ka masla hai — pehle ye theek karo."],
+["PC ki sahi setting","Windows update band rakho kaam ke waqt, antivirus ko tool folder se door rakho, aur hamesha ek hi USB port use karo taake driver dobara na lage. Kaam wala PC alag aur saaf rakho, yehi professional pehchan hai."],
+["Cable ka masla sab se aam hai","Aadhe maslay sirf kharab cable ke hote hain. Hamesha do achi cables rakho aur shak ho to pehle cable badlo, phir driver, phir tool. Ye tartib waqt bachati hai."]]},
+{id:"diagnostics",title:"Diagnostics & Error Codes",desc:"Hang logo, bootloop, update fail — har maslay ka pehla check.",tag:"Troubleshooting",lessons:[
+["Hang on logo","Pehle battery aur charging check karo, phir recovery mode try karo. Agar recovery khulta hai to cache/wipe ka option soch samajh kar use karo — data ka pehle batao. Agar recovery bhi nahi khulta to firmware ki taraf jao."],
+["Bootloop","Phone bar bar restart ho to aksar update adhoora ya system kharab hota hai. Pehle safe mode try karo; agar safe mode chal jaye to masla kisi app ka hai. Na chale to official firmware ka rasta hai."],
+["Update fail","Update rukne ki aam wajah: kam battery, kam storage, kamzor internet, ya ghalat region ka package. Pehle ye chaar cheezein check karo, phir dobara try karo. Zabardasti wala tareeqa aakhri option hai."],
+["Dead phone — pehla check","Dead phone ko pehle charger par 15 minute rakho, phir PC se lagao. Agar PC port deta hai to board zinda hai. Agar bilkul koi response nahi to hardware ki taraf ishara hai — battery aur charging section pehle check hoga."]]},
+{id:"hardware",title:"Hardware Basics",desc:"Board, components aur hardware fault ki bunyadi samajh — software wale ke liye zaroori.",tag:"Hardware",lessons:[
+["Board ke main hisse","Board par processor, storage (eMMC/UFS), power IC, charging IC aur network section hote hain. Software wala technician agar ye pehchan le to customer ko sahi guide kar sakta hai ke masla us ke kaam ka hai ya hardware wale ka."],
+["Battery aur charging","Charging na ho to pehle cable, adapter, phir charging port, phir battery. Garam battery ya phuli hui battery foran badlo — ye safety ka masla hai, is mein der nahi karte."],
+["Display aur touch","Lines, rang kharab ya touch ka hissa na chalna aksar display ka masla hai, software ka nahi. Pehle ye confirm karo taake customer ka waqt aur paisa zaya na ho."],
+["Kab hardware wale ko bhejein","Paani gaya ho, board garam hota ho, ya phone gir kar dead ho — ye hardware ka kaam hai. Apni had pehchanna kamzori nahi, professional hona hai. Acha hardware partner rakho, dono ka kaam chalega."]]},
+{id:"tools",title:"Tools & Dongles Guide",desc:"GSM tools kya karte hain, licence kyun zaroori hai, aur log kaise parhein.",tag:"Tools",lessons:[
+["Tool types samjho","Kuch tools ek brand ke liye hote hain, kuch tamam brands ke liye. Dongle wale tools licence se chalte hain, online tools server se. Pehle apne roz ke kaam dekho, phir tool chuno — ulta karne se paisa phansta hai."],
+["Original licence ka faida","Original tool ka update, support aur sahi file milti hai. Kaam ke darmiyan tool band ho jana customer ke samne sab se buri surat hai. Pehli kamai se original licence ka target rakho."],
+["Log parhna seekho","Tool ka log har step batata hai — phone mila, port khula, file likhi gayi, ya kahan ruka. Error aaye to poora log parho, aakhri line mein wajah hoti hai. Log samajhna hi asal skill hai."],
+["Tool select karne ka usool","Jo brand roz aata hai, usi ka tool pehle. Samsung zyada hai to Samsung ka kaam pakka karo, phir MediaTek, phir baqi. Ek ek karke maharat banao, sab ek saath nahi."]]},
+{id:"adb",title:"ADB & Fastboot Basics",desc:"Safe commands se phone ki maloomat lena aur mode pehchanna.",tag:"Android",lessons:[
+["ADB kya hai","ADB PC se Android phone se baat karne ka official tareeqa hai. Is se device ki maloomat, model, build aur battery ki halat maloom hoti hai — bina kuch kharab kiye."],
+["Pehli safe commands","adb devices se pata chalta hai phone PC ko nazar aa raha hai ya nahi. adb shell getprop ro.product.model se exact model milta hai. Ye dono commands bilkul safe hain aur roz kaam aati hain."],
+["Fastboot mode","Fastboot bootloader ka mode hai. fastboot devices se confirm hota hai phone fastboot mein hai. Is mode mein ghalat command nuqsan kar sakti hai, is liye sirf wohi karo jo samajh aata ho."],
+["USB debugging","ADB ke liye phone mein USB debugging on hona chahiye aur PC ko allow karna parta hai. Customer ke phone par ye setting kaam ke baad wapas band karna achi aadat hai."]]},
+{id:"buyguide",title:"Phone Buy Guide",desc:"Phone kharidne ya customer ko mashwara dene se pehle ki mukammal checklist.",tag:"Guide",lessons:[
+["PTA aur network check","Pakistan mein phone lete waqt PTA approved hona sab se pehle check karo — official DIRBS system se IMEI verify hota hai. Non-PTA phone sasta milega lekin SIM band ho jayegi."],
+["Display, battery, camera test","Safed aur kaali screen par spots dekho, touch ke chaaron konay test karo, battery percentage girne ki raftaar dekho, dono camera aur flash check karo. Ye paanch minute baad ke nuqsan se bachate hain."],
+["Refurbished pehchanna","Screw par nishan, display ke kinare glue, battery health aur box/accessories ka farq refurbished ki pehchan hai. Sasta mile to wajah zaroor poochho."],
+["Customer ko sahi mashwara","Customer ki zaroorat poochho — camera, battery ya gaming. Us ke budget mein best model batao, apna faida baad mein. Sahi mashwara hi dukaan ki saakh banata hai."]]}
+];
+const BRANDS=[["Samsung","Exynos / Snapdragon","Download Mode (Odin), Samsung USB drivers, official firmware region code ke saath match karo."],["Apple iPhone & iPad","Apple A-series","Recovery/DFU mode, iTunes/Finder se official restore, Apple ID customer ka apna hona chahiye."],["Huawei & Honor","Kirin / Snapdragon","HiSuite, eRecovery, exact model aur cust version match karna zaroori hai."],["Xiaomi · Redmi · POCO","Snapdragon / MediaTek","Fastboot mode, MiFlash, region (Global/China/EEA) ka farq lazmi check karo."],["OPPO · Realme · OnePlus","Snapdragon / MediaTek","Recovery update, official OTA package, model code exact match karo."],["Vivo & iQOO","Snapdragon / MediaTek","Recovery mode, official firmware, Funtouch version note karo."],["Google Pixel","Google Tensor","Fastboot, official factory image, build number match karo."],["Motorola","Snapdragon","Fastboot, Lenovo/Motorola rescue tool, exact model XT code dekho."],["Nokia","Snapdragon / Unisoc","Recovery, official update, model TA code note karo."],["Sony Xperia","Snapdragon","Flash mode, Xperia Companion, customisation number check karo."],["ASUS & ROG","Snapdragon","Fastboot/recovery, official firmware SKU match karo."],["Tecno · Infinix · itel","MediaTek / Unisoc","Exact model aur build number sab se zaroori, official firmware hi use karo."],["LG","Snapdragon / MediaTek","Download mode, LG Bridge, exact model suffix check karo."],["HTC","Snapdragon / MediaTek","Download/recovery mode, CID aur MID match karo."],["ZTE","Snapdragon / Unisoc","Recovery update, exact model code note karo."],["Lenovo","Snapdragon / MediaTek","Rescue tool, exact model aur region check karo."],["Meizu","MediaTek / Exynos","Recovery update, Flyme version aur model match karo."],["BlackBerry","Snapdragon","Autoloader official, exact model variant dekho."],["Alcatel / TCL","MediaTek / Snapdragon","Mobile Upgrade tool, exact model code check karo."],["Sharp","Snapdragon / MediaTek","Recovery update, exact model aur region note karo."]];
+const GLOSSARY=[["Firmware","Phone ka poora system software jo company deti hai."],["Flashing","Firmware ko phone mein likhne ka amal."],["Bootloader","Phone on hote hi sab se pehle chalne wala chhota program."],["Recovery Mode","System se alag chalne wala mode jahan reset/update hota hai."],["Download Mode","Samsung ka firmware likhne wala mode."],["Fastboot","Bootloader ka mode jahan PC se commands jati hain."],["ADB","PC se Android se baat karne ka official tareeqa."],["Driver","PC ko phone pehchanne mein madad dene wala software."],["Chipset","Phone ka main processor — MediaTek, Qualcomm, Exynos waghera."],["eMMC / UFS","Phone ki andar wali storage chip."],["Build Number","Software ke exact version ki pehchan."],["Region / CSC","Kis mulk ke liye firmware bana hai, us ka code."],["OTA Update","Internet se seedha phone par aane wala update."],["Bootloop","Phone ka bar bar restart hona, home screen tak na jana."],["Hang on Logo","Phone ka logo par ruk jana."],["Dongle","Licence wali USB key jis se tool chalta hai."],["Log","Tool ki report jo har step aur error batati hai."],["Port","PC par phone ke connect hone ki jagah (COM port)."],["IMEI","Har phone ka unique pehchan number."],["PTA Approved","Pakistan mein SIM chalane ki official ijazat wala phone."],["Refurbished","Purana phone theek karke naya jaisa becha gaya."],["Cache","Aarzi files jo system raftaar ke liye rakhta hai."],["Wipe / Reset","Phone ko factory halat par wapas le jana, data jata hai."],["Backup","Data ki copy jo maslay se pehle bana li jaye."]];
+const ERRORS=[["Hang on logo","Battery, recovery mode, phir firmware"],["Bootloop","Safe mode try karo, phir official firmware"],["Update fail","Battery, storage, internet, region check"],["Phone dead, PC port deta hai","Board zinda hai — software ki taraf jao"],["Phone dead, koi port nahi","Hardware check — battery/charging section"],["Apps crash","App update, cache clear, storage check"],["Charging nahi","Cable, adapter, port, phir battery"],["Touch ka hissa nahi chalta","Aksar display ka masla, software nahi"]];
+const ADB=[["adb devices","Phone PC ko nazar aa raha hai ya nahi"],["adb shell getprop ro.product.model","Exact model maloom karo"],["adb shell getprop ro.build.display.id","Build number maloom karo"],["fastboot devices","Phone fastboot mode mein hai ya nahi"]];
+const BUY=["PTA approved hai (DIRBS se check kiya)","Display par spot/line nahi, touch har konay par chalta hai","Battery phuli hui nahi, percentage theek girta hai","Dono camera, flash, speaker, mic test kiye","Charging port aur cable theek lagta hai","SIM signal aur Wi-Fi chal raha hai","Box/accessories aur warranty ki baat saaf hai","Seller ki pehchan aur raseed mil gayi"];
+
+const $=id=>document.getElementById(id);
+const done=new Set();
+let currentCourse=null;
+const VIEWS=[["dashboard","Dashboard"],["courses","Courses"],["brands","Brands"],["glossary","Glossary"],["reference","Reference"],["services","Services"],["settings","Settings"]];
+function show(view){
+  document.querySelectorAll(".view").forEach(v=>v.classList.toggle("on",v.id==="view-"+view));
+  document.querySelectorAll("[data-view-btn]").forEach(b=>b.classList.toggle("on",b.dataset.viewBtn===view));
+  window.scrollTo({top:0,behavior:"smooth"});
+}
+function navHTML(cls){return VIEWS.map(v=>`<button class="${cls}" data-view-btn="${v[0]}">${v[1]}</button>`).join("");}
+$("tabs").innerHTML=navHTML("tab");
+const SHORT={dashboard:"Home",courses:"Courses",brands:"Brands",glossary:"Glossary",reference:"Reference",services:"Services",settings:"Settings"};
+$("bottomNav").innerHTML=VIEWS.map(v=>`<button data-view-btn="${v[0]}">${SHORT[v[0]]}</button>`).join("");
+document.querySelectorAll("[data-view-btn]").forEach(b=>b.addEventListener("click",()=>show(b.dataset.viewBtn)));
+
+function courseProgress(c){const d=c.lessons.filter((l,i)=>done.has(c.id+":"+i)).length;return{d,total:c.lessons.length,pct:Math.round(d/c.lessons.length*100)};}
+function totalProgress(){let d=0,t=0;COURSES.forEach(c=>{const p=courseProgress(c);d+=p.d;t+=p.total;});return{d,t,pct:t?Math.round(d/t*100):0};}
+function courseCard(c){const p=courseProgress(c);return `<button class="card" data-course="${c.id}"><h3>${c.title}</h3><p>${c.desc}</p><div class="bar"><i style="width:${p.pct}%"></i></div><span class="tag">${c.tag} · ${p.d}/${p.total} lessons</span></button>`;}
+function renderCourses(filter=""){
+  const list=COURSES.filter(c=>(c.title+" "+c.desc+" "+c.tag).toLowerCase().includes(filter));
+  $("dashGrid").innerHTML=list.map(courseCard).join("");
+  $("courseGrid").innerHTML=list.map(courseCard).join("");
+  $("courseEmpty").style.display=list.length?"none":"block";
+  document.querySelectorAll("[data-course]").forEach(b=>b.addEventListener("click",()=>openCourse(b.dataset.course)));
+  const tp=totalProgress();
+  $("statLessons").textContent=tp.t;$("statProgress").textContent=tp.pct+"%";
+  $("settingsProgress").textContent=tp.d+" / "+tp.t+" lessons complete ("+tp.pct+"%)";
+}
+function openCourse(id){
+  currentCourse=COURSES.find(c=>c.id===id);if(!currentCourse)return;
+  $("courseTag").textContent=currentCourse.tag;
+  $("courseTitle").textContent=currentCourse.title;
+  $("courseDesc").textContent=currentCourse.desc;
+  renderLessons();show("course");
+}
+function renderLessons(){
+  const c=currentCourse,p=courseProgress(c);
+  $("courseBar").style.width=p.pct+"%";
+  $("courseProgressText").textContent=p.d+" / "+p.total+" lessons complete ("+p.pct+"%)";
+  $("lessonList").innerHTML=c.lessons.map((l,i)=>{
+    const key=c.id+":"+i,isDone=done.has(key);
+    return `<div class="lesson" id="lesson-${i}"><button data-lesson="${i}"><span class="num">${i+1}</span>${l[0]}<span class="done">${isDone?"✓ Complete":""}</span></button>
+    <div class="body"><p>${l[1]}</p><button class="btn ${isDone?"ghost":""}" data-complete="${i}">${isDone?"Complete hai ✓":"Lesson complete mark karo"}</button></div></div>`;
+  }).join("");
+  document.querySelectorAll("[data-lesson]").forEach(b=>b.addEventListener("click",()=>$("lesson-"+b.dataset.lesson).classList.toggle("open")));
+  document.querySelectorAll("[data-complete]").forEach(b=>b.addEventListener("click",e=>{
+    e.stopPropagation();const key=c.id+":"+b.dataset.complete;
+    done.has(key)?done.delete(key):done.add(key);
+    renderLessons();renderCourses($("globalSearch").value.trim().toLowerCase());
+    $("lesson-"+b.dataset.complete).classList.add("open");
+  }));
+}
+$("courseBack").addEventListener("click",()=>show("courses"));
+$("resetProgress").addEventListener("click",()=>{done.clear();renderCourses();if(currentCourse)renderLessons();});
+
+$("brandChips").innerHTML=BRANDS.map((b,i)=>`<button class="chip" data-brand="${i}">${b[0]}</button>`).join("");
+document.querySelectorAll("[data-brand]").forEach(btn=>btn.addEventListener("click",()=>{
+  const b=BRANDS[+btn.dataset.brand],panel=$("brandPanel");
+  panel.style.display="block";
+  panel.innerHTML=`<h3 style="font-size:19px">${b[0]}</h3>
+  <div class="row"><b>Chipset</b><span>${b[1]}</span></div>
+  <div class="row"><b>Guide</b><span>${b[2]}</span></div>
+  <div class="row"><b>Pehla usool</b><span>Exact model + build number note karo, official firmware hi use karo, data ka customer ko pehle batao.</span></div>`;
+  panel.scrollIntoView({behavior:"smooth",block:"nearest"});
+}));
+
+function renderGlossary(filter=""){
+  const list=GLOSSARY.filter(g=>(g[0]+" "+g[1]).toLowerCase().includes(filter));
+  $("glossaryList").innerHTML=list.map(g=>`<div class="row"><b>${g[0]}</b><span>${g[1]}</span></div>`).join("");
+  $("glossaryList").style.display=list.length?"block":"none";
+  $("glossaryEmpty").style.display=list.length?"none":"block";
+}
+$("errorList").innerHTML=ERRORS.map(e=>`<div class="row"><b>${e[0]}</b><span>${e[1]}</span></div>`).join("");
+$("adbList").innerHTML=ADB.map(a=>`<div class="row"><code>${a[0]}</code><span>${a[1]}</span></div>`).join("");
+$("buyList").innerHTML=BUY.map((b,i)=>`<label class="check"><input type="checkbox" data-buy="${i}">${b}</label>`).join("");
+function buyScore(){const n=document.querySelectorAll("[data-buy]:checked").length;$("buyScore").textContent=n+" / "+BUY.length+" check ho gaya"+(n===BUY.length?" — phone lene ke liye tayyar hai ✓":"");}
+document.querySelectorAll("[data-buy]").forEach(c=>c.addEventListener("change",buyScore));buyScore();
+
+$("globalSearch").addEventListener("input",e=>{
+  const v=e.target.value.trim().toLowerCase();
+  renderCourses(v);renderGlossary(v);
+  if(v){const active=document.querySelector(".view.on").id;
+    if(active!=="view-courses"&&active!=="view-glossary")show("courses");}
+});
+
+const mq=window.matchMedia("(prefers-color-scheme: dark)");
+function setAppearance(mode){
+  document.documentElement.dataset.appearance=mode;
+  document.querySelectorAll("[data-appearance-btn]").forEach(b=>b.classList.toggle("on",b.dataset.appearanceBtn===mode));
+  const dark=mode==="dark"||(mode==="system"&&mq.matches);
+  $("themeColor").content=dark?"#06110e":"#eef7f2";
+}
+document.querySelectorAll("[data-appearance-btn]").forEach(b=>b.addEventListener("click",()=>setAppearance(b.dataset.appearanceBtn)));
+if(mq.addEventListener)mq.addEventListener("change",()=>{if(document.documentElement.dataset.appearance==="system")setAppearance("system");});
+setAppearance("system");
+
+const I18N={
+en:{tagline:"GSM Software Repair Academy",badge:"Super Premium Theme · System Appearance · 3 Languages",h1a:"Mobile software repair",h1b:"academy",heroP:"Open a course from the dashboard, read the lesson, mark it complete and watch your progress. Brands, glossary, error codes and settings all work inside this one academy.",sCourses:"Courses",sLessons:"Lessons",sBrands:"Brand guides",sProgress:"Your progress",dashCourses:"Courses",dashCoursesP:"Tap any course to open its lessons.",coursesH:"All Courses",coursesP:"Every course has step-by-step lessons. Read a lesson, then mark it complete.",empty:"Nothing found for this search.",empty2:"Nothing found for this search.",back:"Back",brandsH:"Brand Guides",brandsP:"Choose a brand to open its modes, drivers, firmware and common-problems guide.",glossaryH:"Glossary — Technical Terms",glossaryP:"Every technical term in simple words. Search above to find a term.",refH:"Reference",refP:"Error codes, safe ADB commands and the phone-buying checklist.",errH:"Common Problems and First Check",adbH:"Safe ADB / Fastboot Commands",buyH:"Phone Buy Checklist",buyP:"Tick each item while buying a phone.",servicesH:"Professional Services",servicesP:"Have a software problem with your phone, or need a reliable software partner for your shop?",sv1h:"Software Repair",sv1p:"Professional diagnosis and repair for hang-on-logo, bootloop, failed updates and software errors.",sv2h:"Firmware and Updates",sv2p:"Official firmware for the right model, a safe flashing process and update guidance.",sv3h:"Training and Guidance",sv3p:"GSM software foundations, PC setup, drivers and tools explained for beginners.",contactH:"Let's get started",contactP:"Tell me your phone model and the problem, and I will guide you on the solution and how long it takes.",contactBtn:"Contact on GitHub",settingsH:"Settings",settingsP:"Change theme, appearance and language here.",themeP:"The default theme is always Super Premium.",appearanceP:"System is the default — automatic by your device dark/light mode.",langP:"Choose the interface language. Lessons are in Roman Urdu.",progressH:"Progress",resetBtn:"Reset progress",foot:"Learn, practise, and earn from your skill."},
+ur:{tagline:"جی ایس ایم سافٹ ویئر ریپیئر اکیڈمی",badge:"سپر پریمیم تھیم · سسٹم اپیئرنس · تین زبانیں",h1a:"موبائل سافٹ ویئر ریپیئر",h1b:"اکیڈمی",heroP:"ڈیش بورڈ سے کورس کھولو، سبق پڑھو، مکمل نشان لگاؤ اور اپنی پیش رفت دیکھو۔ برانڈز، لغت، ایرر کوڈز اور سیٹنگز سب اسی اکیڈمی میں کام کرتے ہیں۔",sCourses:"کورسز",sLessons:"اسباق",sBrands:"برانڈ گائیڈز",sProgress:"تمہاری پیش رفت",dashCourses:"کورسز",dashCoursesP:"کسی بھی کورس پر ٹیپ کرو، اس کے اسباق کھل جائیں گے۔",coursesH:"تمام کورسز",coursesP:"ہر کورس میں مرحلہ وار اسباق ہیں۔ سبق پڑھو، پھر مکمل نشان لگاؤ۔",empty:"اس تلاش پر کچھ نہیں ملا۔",empty2:"اس تلاش پر کچھ نہیں ملا۔",back:"واپس",brandsH:"برانڈ گائیڈز",brandsP:"برانڈ چنو — اس کے موڈز، ڈرائیورز، فرم ویئر اور عام مسائل کی گائیڈ کھلے گی۔",glossaryH:"لغت — تکنیکی الفاظ",glossaryP:"ہر تکنیکی لفظ آسان زبان میں۔ اوپر تلاش سے لفظ ڈھونڈو۔",refH:"حوالہ",refP:"ایرر کوڈز، محفوظ اے ڈی بی کمانڈز اور فون خریدنے کی چیک لسٹ۔",errH:"عام مسائل اور پہلا چیک",adbH:"محفوظ اے ڈی بی / فاسٹ بوٹ کمانڈز",buyH:"فون خریدنے کی چیک لسٹ",buyP:"فون لیتے وقت ایک ایک کر کے نشان لگاؤ۔",servicesH:"پروفیشنل سروسز",servicesP:"فون کا سافٹ ویئر مسئلہ ہے یا دکان کے لیے قابلِ اعتماد سافٹ ویئر پارٹنر چاہیے؟",sv1h:"سافٹ ویئر ریپیئر",sv1p:"ہینگ لوگو، بوٹ لوپ، اپڈیٹ فیل اور سافٹ ویئر ایررز کی پروفیشنل تشخیص اور ریپیئر۔",sv2h:"فرم ویئر اور اپڈیٹ",sv2p:"صحیح ماڈل کے لیے آفیشل فرم ویئر، محفوظ فلیشنگ اور اپڈیٹ رہنمائی۔",sv3h:"ٹریننگ اور رہنمائی",sv3p:"ابتدائی افراد کے لیے جی ایس ایم سافٹ ویئر کی بنیاد، پی سی سیٹ اپ، ڈرائیورز اور ٹولز۔",contactH:"کام شروع کرتے ہیں",contactP:"اپنا فون ماڈل اور مسئلہ بتاؤ، میں حل اور وقت کی رہنمائی کر دوں گا۔",contactBtn:"گٹ ہب پر رابطہ کرو",settingsH:"سیٹنگز",settingsP:"تھیم، اپیئرنس اور زبان یہاں سے بدلو۔",themeP:"ڈیفالٹ تھیم ہمیشہ سپر پریمیم ہے۔",appearanceP:"سسٹم ڈیفالٹ ہے — ڈیوائس کے ڈارک/لائٹ موڈ کے حساب سے خودکار۔",langP:"انٹرفیس کی زبان چنو۔ اسباق رومن اردو میں ہیں۔",progressH:"پیش رفت",resetBtn:"پیش رفت ری سیٹ کرو",foot:"سیکھو، پریکٹس کرو، اور اپنی اسکل سے کماؤ۔"}
+};
+const original={};
+document.querySelectorAll("[data-i]").forEach(el=>original[el.dataset.i]=el.textContent);
+function setLang(lang){
+  document.querySelectorAll("[data-lang-btn]").forEach(b=>b.classList.toggle("on",b.dataset.langBtn===lang));
+  document.documentElement.lang=lang==="roman"?"ur-Latn":lang;
+  document.documentElement.dir=lang==="ur"?"rtl":"ltr";
+  document.querySelectorAll("[data-i]").forEach(el=>{const k=el.dataset.i;el.textContent=(I18N[lang]&&I18N[lang][k])||original[k];});
+}
+document.querySelectorAll("[data-lang-btn]").forEach(b=>b.addEventListener("click",()=>setLang(b.dataset.langBtn)));
+
+$("year").textContent=new Date().getFullYear();
+renderCourses();renderGlossary();show("dashboard");
+</script>
+</body>
+</html>
