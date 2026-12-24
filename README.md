@@ -32,8 +32,4 @@ Available in **Roman Urdu** and **English**.
 Mobile-first bottom navigation with quick access to every section, plus an in-app search
 that covers lessons, brand guides, glossary terms and reference content.
 
-## 🔧 To finish
-
-- Add the WhatsApp number to the contact button in `index.html` (`#waBtn`);
-  it currently links to the GitHub profile.
-- Add city / service area if local customers are the target.
+# ⚡️Dev - Zayed Ali 
